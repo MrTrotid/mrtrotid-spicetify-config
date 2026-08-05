@@ -1,0 +1,13 @@
+; Spotify global prefs (sanitized - autologin credentials removed)
+; Path: ~/.var/app/com.spotify.Client/config/spotify/prefs
+; NOTE: your real prefs file contains autologin.* tokens. Never commit it.
+; Only the non-sensitive keys are kept here as a reference.
+app.window.state.saved=true
+app.window.position.width=1908
+es.send-on-startup=true
+core.clock_delta=0
+storage.last-location="/home/YOUR_USER/.var/app/com.spotify.Client/cache/spotify/Storage"
+app.window.state=2
+app.window.position.saved=true
+app.window.position.height=1028
+app.last-launched-version="1.2.92.147.g5b8f9367"

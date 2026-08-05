@@ -1,0 +1,12 @@
+; Spotify per-user prefs (sanitized)
+; Path: ~/.var/app/com.spotify.Client/config/spotify/Users/<username>-user/prefs
+;
+; IMPORTANT (Linux tray):
+;   ui.minimize_to_tray=true  => "Close button should minimize the Spotify window"
+;   Spotify does NOT read this from the global prefs file - it must live in the
+;   per-user prefs. Without this key, closing the window quits Spotify.
+connect.mdns_devices="[]"
+connect.dial_devices="[]"
+audio.play_bitrate_non_metered_migrated=true
+app.player.volume=56356
+ui.minimize_to_tray=true
